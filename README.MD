@@ -6,6 +6,7 @@
 
 ### Run
 ```bash
+python -m pip install -r requirements.txt
 python batch/init_db.py --rows 20
 python batch/batch_predict.py
 python -m batch.scheduler
